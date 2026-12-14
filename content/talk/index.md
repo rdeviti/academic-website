@@ -1,28 +1,30 @@
 ---
-title: CoVault - A Secure Analytics Platform
+title: "CoVault: A Secure Analytics Platform"
 
 #event: MIT CSAIL Security Seminar
 #event_url: http://css.csail.mit.edu/security-seminar/details.html#Jun2823
 
 locations: 
+- location: ZISC Seminar Series, ETH Zürich, Zürich, Switzerland
+  date: '2025-10-03'
+- location: USENIX Security '25 (conference talk), Seattle, WA, USA
+  date: '2025-08-13'
 - location: University of Oxford, Oxford, UK
   date: '2023-11-16'
 - location: Imperial College London, London, UK
   date: '2023-11-13'
-- location: Harvard University, Cambridge, MA, US
+- location: Harvard University, Cambridge, MA, USA
   date: '2023-07-05'
-- location: Brown University, Providence, RI, US
+- location: Brown University, Providence, RI, USA
   date: '2023-06-30'
-- location: MIT CSAIL Security Seminar @ MIT, Cambridge, MA, US
+- location: MIT Security Seminar, Cambridge, MA, USA
   date: '2023-06-28'
-- location: Northeastern University, Boston, MA, US
+- location: Northeastern University, Boston, MA, USA
   date: '2023-06-26'
-- location: ETH Zürich, Zürich, CH
-  date: '2022-09-22'
 
 summary: 
 abstract: 'Many types of analytics on personal data can be made differentially private, thus alleviating concerns about the privacy of individuals. However, no analytics platform currently exists that can technically prevent data leakage and misuse with minimal trust assumptions; as a result, analytics that would be in the public interest are not done in privacy-conscious societies. To bridge this gap, we present secure selective analytics (SSA), where data sources can a priori restrict the use of their data to a pre-defined set of privacy-preserving analytics queries performed by a specific group of analysts, and for a limited period. Furthermore, we show that a scalable SSA platform can be built in a strong threat model based on minimal trust.
-In this talk, I will present CoVault, an SSA platform that relies on a minimal trust implementation of functional encryption (FE), using a combination of secret sharing, secure multi-party computation (MPC), and trusted execution environments (TEEs). CoVault tolerates the compromise of a subset of TEE implementations as well as side channels. Despite the high cost of MPC, we show that ConSeal scales to very large databases using MapReduce-based query parallelization.'
+In this talk, I will present CoVault, an SSA platform that relies on a minimal trust implementation of functional encryption (FE), using a combination of secret sharing, secure multi-party computation (MPC), and trusted execution environments (TEEs). CoVault tolerates the compromise of a subset of TEE implementations as well as side channels. Despite the high cost of MPC, we show that CoVault scales to very large databases using MapReduce-based query parallelization.'
 
 # Talk start and end times.
 # End time can optionally be hidden by prefixing the line with `#`.

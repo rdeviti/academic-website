@@ -48,7 +48,7 @@ local_business_type = ""
 org_name = ""
 
 # Description for social sharing and search engines. If undefined, superuser role is used in place.
-description = ""
+description = "Roberta De Viti, PhD candidate at MPI-SWS: secure distributed systems for analytics and vector search at scale, with confidential computing and MPC."
 
 ############################
 ## Site Features
@@ -93,7 +93,7 @@ phone = "+49 681 9303 9136"
 
 # Address
 # For country_code, use the 2-letter ISO code (see https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2 )
-address = {street = "Campus E1 5", city = "Saarbruecken", region = "", postcode = "66123", country = "Germany", country_code = "DE"}
+address = {street = "Campus E1 5", city = "Saarbrücken", region = "", postcode = "66123", country = "Germany", country_code = "DE"}
 
 # Geographic coordinates
 # To get your coordinates, right-click on Google Maps and choose "What's here?". The coords will show up at the bottom.
@@ -127,7 +127,7 @@ address = {street = "Campus E1 5", city = "Saarbruecken", region = "", postcode 
 sharing_image = ""
 
 # Twitter username (without @). Used when a visitor shares your site on Twitter.
-twitter = "rdeviti"
+twitter = ""
 
 ############################
 ## Regional Settings
