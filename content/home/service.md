@@ -46,7 +46,7 @@ design:
   <ul style="margin-top:1.5em">
   <i class="fas fa-book" style="margin-right:0.5em"></i>
   <i>JSys</i>
-  <b style="margin-left:0.4em">Journal of Systems Research</b>
+  <b style="margin-left:0.4em"><a href="https://www.jsys.org">Journal of Systems Research</a></b>
   <p><i>Publicity Chair on the Editorial Board, 2022-2026</i></p>
   </ul>
   <ul style="margin-top:1.5em">

@@ -23,13 +23,14 @@ organizations:
 bio: PhD candidate at MPI-SWS and Saarland University, working on secure distributed systems.
 
 interests:
-- Security and Privacy
 - Distributed Systems
-- Vector Search
+- Cloud Security
 - Confidential Computing
+- Embedding Vector Search
 - Applied Cryptography
 - Multi-Party Computation
 - Mobile Systems
+- Security and Privacy
 
 education:
   courses:
@@ -84,13 +85,13 @@ email: ""
 
 <div style="text-align: justify;">
 
-I'm a PhD candidate at the <b>Max Planck Institute for Software Systems</b> (<a href="https://www.mpi-sws.org">MPI-SWS</a>) and Saarland University (UdS), in Germany.
+I'm a PhD candidate at the Max Planck Institute for Software Systems (<a href="https://www.mpi-sws.org">MPI-SWS</a>) and Saarland University (UdS), in Germany.
 
 I work in the Distributed Systems and Security & Privacy groups, where I am co-advised by <a href="https://people.mpi-sws.org/~druschel/">Peter Druschel</a> and <a href="https://people.mpi-sws.org/~dg/">Deepak Garg</a>. I am broadly interested in designing, building, and analyzing <b>secure</b> and <b>privacy-preserving distributed systems</b>. In particular, I am studying cryptographic techniques that run computation on sensitive private data; my research focus is to apply these techniques to real-world <b>large-scale</b> systems, and to explore the consequent trade-offs between security, efficiency, and functionality.
 
 In 2025, I was a Student Researcher at <b>Google Zürich</b>, where I worked on large-scale <b>vector search</b> and co-authored a <a href="https://doi.org/10.1145/3805712.3809894">SIGIR '26 short paper</a> on evaluating retrieval quality.
 
-At MPI-SWS, I built CoVault, a secure analytics platform. This platform is <i>secure</i> under a strong threat model without relying on a single root of trust: it isolates each <b>Multi-Party Computation (MPC)</b> party in a <b>Trusted Execution Environment (TEE)</b> from a different hardware vendor, so the parties can be colocated securely and, in turn, scale to the resources of a datacenter. This platform also allows data sources to a priori restrict the use of their sensitive data to a pre-defined set of queries, run by specific analysts, and for a limited period. More recently, I've built an end-to-end system for secure, multi-source <b>similarity search</b>, covering index construction, search, and maintenance in MPC.
+At MPI-SWS, I built <a href="https://www.usenix.org/conference/usenixsecurity25/presentation/de-viti">CoVault</a>, a secure analytics platform. This platform is <i>secure</i> under a strong threat model without relying on a single root of trust: it isolates each <b>Multi-Party Computation (MPC)</b> party in a <b>Trusted Execution Environment (TEE)</b> from a different hardware vendor, so the parties can be colocated securely and, in turn, scale to the resources of a datacenter. This platform also allows data sources to a priori restrict the use of their sensitive data to a pre-defined set of queries, run by specific analysts, and for a limited period. More recently, I've built an end-to-end system for secure, multi-source <b>similarity search</b>, covering index construction, search, and maintenance in MPC.
 
 Previously, I explored different areas such as network side channels and secure mobile systems: I worked on <a href="https://www.usenix.org/system/files/sec22-mehta.pdf">Pacer</a>, a project aimed at ensuring data privacy in cloud services against <b>network side-channel</b> leaks, and <a href="https://dl.acm.org/doi/pdf/10.1145/3307334.3326101">enClosure</a>, a project on secure and private communication enabled by chains of <b>mobile encounters</b>.
 

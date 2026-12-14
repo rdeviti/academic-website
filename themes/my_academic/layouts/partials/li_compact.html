@@ -53,7 +53,7 @@
         <ul>
           {{ range $location := . }}
             <li>
-              {{ partial "functions/get_talk_dates.html" $location }}
+              <span style="display:inline-block; min-width:6.5em">{{ partial "functions/get_talk_dates.html" $location }}</span>
               <span class="middot-divider"></span>
               {{ $location.location }}
             </li>
